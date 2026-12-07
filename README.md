@@ -1,3 +1,4 @@
+
 # -SOLUTION-TO-A-SYSTEM-OF-LINEAR-EQUATIONS
 ## Aim:
 To write a python program to find a solution to a system of linear equations.
@@ -24,8 +25,7 @@ C=np.linalg.solve(A,B)
 print(C)
 ```
 ## Output:
-<img width="930" height="862" alt="image" src="https://github.com/user-attachments/assets/aec675d9-88b9-475e-8f29-bd0af32e4713" />
-
+<img width="1470" height="956" alt="Screenshot 2026-12-07 at 9 10 34 AM" src="https://github.com/user-attachments/assets/12c9803e-d961-4e3d-bbdd-147572ea2a06" />
 ## Result: 
 Thus the solutions for the linear equations are successfully solved using python program
 
